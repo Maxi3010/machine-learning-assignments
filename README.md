@@ -1,5 +1,7 @@
 # Machine Learning Coursework
 
+**English** · [Deutsch](README.de.md)
+
 > Four assignments completed during the Machine Learning course at **IMC University of Applied Sciences Krems**.
 
 **Author:** Maximilian Knapp · Informatics Student
@@ -36,7 +38,8 @@ machine-learning-projects/
 │   ├── dry_bean_classification_pytorch_Maximilian.ipynb
 │   ├── dry_bean_classification_tensorflow_Maxmilian.ipynb
 │   └── Lecture_10_Dry_Bean_Dataset.csv
-└── README.md
+├── README.md
+└── README.de.md
 ```
 
 ---
